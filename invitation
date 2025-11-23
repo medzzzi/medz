@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container fade-in">
+    <h1 class="title">You're Invited</h1>
+
+    <img src="butterfly.png" class="butterfly" id="goNext">
+
+    <p class="tap">Tap the butterfly to continue</p>
+  </div>
+
+<script>
+document.getElementById("goNext").addEventListener("click", () => {
+    document.body.classList.add("fade-out");
+    setTimeout(() => {
+        window.location.href = "page2.html";
+    }, 700); 
+});
+</script>
+
+</body>
+</html>
